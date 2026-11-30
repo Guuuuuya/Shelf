@@ -177,9 +177,11 @@
   }
 
   function splitTracks(raw) {
+    const text = String(raw || '').trim();
+    if (!text) return [];
+    const parts = /\n/.test(text) ? text.split(/\n/) : text.split(/[;,]/);
     const seen = new Set();
-    return String(raw || '')
-      .split(/[,\n;]/)
+    return parts
       .map((s) => s.trim())
       .filter((s) => {
         if (!s || seen.has(s.toLowerCase())) return false;
