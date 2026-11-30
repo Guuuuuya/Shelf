@@ -176,6 +176,19 @@
     return wrap;
   }
 
+  function fmtDate(iso) {
+    const d = new Date(iso);
+    return isNaN(d.getTime())
+      ? ''
+      : d.toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+  }
+
+  function dateLine(a) {
+    const added = a.addedAt ? fmtDate(a.addedAt) : '';
+    const reviewed = a.updatedAt && a.updatedAt !== a.addedAt ? fmtDate(a.updatedAt) : '';
+    return [added && 'Added ' + added, reviewed && 'Reviewed ' + reviewed].filter(Boolean).join(' · ');
+  }
+
   function splitTracks(raw) {
     const text = String(raw || '').trim();
     if (!text) return [];
@@ -205,6 +218,9 @@
     });
     const sorts = {
       recent: (a, b) => String(b.addedAt).localeCompare(String(a.addedAt)),
+      'released-desc': (a, b) => (Number(b.year) || 0) - (Number(a.year) || 0),
+      'released-asc': (a, b) => (Number(a.year) || 9999) - (Number(b.year) || 9999),
+      reviewed: (a, b) => String(b.updatedAt || b.addedAt).localeCompare(String(a.updatedAt || a.addedAt)),
       artist: (a, b) => a.artist.localeCompare(b.artist) || a.album.localeCompare(b.album),
       album: (a, b) => a.album.localeCompare(b.album),
       rating: (a, b) => b.rating - a.rating || a.artist.localeCompare(b.artist)
@@ -458,9 +474,7 @@
     review.textContent = a.review || '';
     review.hidden = !a.review;
 
-    $('viewAdded').textContent = a.addedAt
-      ? 'Added ' + new Date(a.addedAt).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' })
-      : '';
+    $('viewAdded').textContent = dateLine(a);
 
     $('viewEdit').hidden = !token;
     $('viewDelete').hidden = !token;

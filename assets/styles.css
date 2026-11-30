@@ -13,8 +13,8 @@
   --accent-soft: #f0c48c;
   --accent-dim: #8a6438;
   --danger: #d9715f;
-  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --radius: 5px;
 }
 
@@ -82,9 +82,10 @@ a:hover{ color: var(--accent-soft); }
 .brand h1{
   margin: 0;
   font-family: var(--serif);
-  font-weight: 400;
-  font-size: clamp(30px, 4vw, 42px);
-  letter-spacing: .01em;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: clamp(32px, 4vw, 44px);
+  letter-spacing: -.012em;
   line-height: 1;
 }
 
@@ -361,10 +362,11 @@ main{
 .album-title{
   margin: 0;
   font-family: var(--serif);
-  font-weight: 400;
-  font-size: 18.5px;
-  line-height: 1.25;
-  letter-spacing: .005em;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 19px;
+  line-height: 1.28;
+  letter-spacing: -.006em;
   overflow-wrap: anywhere;
 }
 
@@ -394,8 +396,9 @@ main{
 .excerpt{
   margin: 8px 0 0;
   font-family: var(--serif);
-  font-size: 14px;
-  line-height: 1.55;
+  font-optical-sizing: auto;
+  font-size: 14.5px;
+  line-height: 1.5;
   color: #b7ada1;
   font-style: italic;
   display: -webkit-box;
@@ -413,7 +416,9 @@ main{
 .empty-line{
   margin: 0;
   font-family: var(--serif);
-  font-size: 26px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 27px;
   font-style: italic;
   color: #cfc4b6;
 }
@@ -486,9 +491,10 @@ dialog::backdrop{
 .sheet-head h2{
   margin: 0;
   font-family: var(--serif);
-  font-weight: 400;
-  font-size: 25px;
-  letter-spacing: .01em;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 26px;
+  letter-spacing: -.008em;
 }
 
 .sheet-foot{
@@ -687,29 +693,40 @@ input, textarea, select{ font: inherit; color: var(--ink); }
   padding: 40px 0;
   text-align: center;
   font-family: var(--serif);
+  font-optical-sizing: auto;
   font-style: italic;
-  font-size: 17px;
+  font-size: 18px;
   color: var(--muted-2);
   border-top: 1px dashed var(--line-soft);
   border-bottom: 1px dashed var(--line-soft);
 }
 
-.track-chips{ display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+.track-chips{ display: flex; flex-wrap: wrap; align-items: flex-start; gap: 7px; margin-top: 18px; }
 .track-chips:empty{ display: none; }
 .track-chips span{
   border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 4px 11px;
+  border-radius: 10px;
+  padding: 5px 11px;
   font-size: 12px;
+  line-height: 1.4;
   color: #cbbfae;
   background: rgba(255,255,255,.02);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .review{
   margin: 20px 0 0;
   font-family: var(--serif);
-  font-size: 16.5px;
-  line-height: 1.72;
+  font-optical-sizing: auto;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.75;
   color: #e2d8ca;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
