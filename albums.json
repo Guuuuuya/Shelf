@@ -1,23 +1,6 @@
 {
   "albums": [
     {
-      "id": "597925ec-f19a-4f07-9ef8-a575c0cd96ba",
-      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/75/5b/30755bfd-3225-8a60-ac85-0cf74876f84e/18UMGIM84859.rgb.jpg/600x600bb.jpg",
-      "artist": "Sam Smith & Normani",
-      "album": "Dancing With A Stranger - Single",
-      "year": "2019",
-      "genre": "Pop",
-      "rating": 0,
-      "favoriteTracks": [
-        "a, s, d",
-        "c",
-        "v"
-      ],
-      "review": "a",
-      "addedAt": "2026-11-30T13:13:27.570Z",
-      "updatedAt": "2026-11-30T13:13:27.570Z"
-    },
-    {
       "id": "a90a7f6a-e6ce-49d3-af47-ebf4469da79e",
       "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b6/08/46/b60846e5-0d34-fac1-5fbb-0de2db0984ea/dj.ufgtxxzl.jpg/600x600bb.jpg",
       "artist": "Chico Buarque",
