@@ -1,6 +1,22 @@
 {
   "albums": [
     {
+      "id": "639e0460-89a3-45d4-8007-05fa9d97e596",
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/73/81/d07381fa-a435-02be-d726-e70f337007d2/13UMGIM90173.rgb.jpg/600x600bb.jpg",
+      "artist": "Legião Urbana",
+      "album": "As Quatro Estações",
+      "year": "1989",
+      "genre": "Worldwide",
+      "rating": 4,
+      "favoriteTracks": [
+        "Há Tempos",
+        "Quando O Sol Bater Na Janela Do Teu Quarto"
+      ],
+      "review": "Eu já não sei mais o que escrever sobre essa banda. Todo álbum é relativamente parecido, mais ou menos metade é bosta e a outra metade é o mais puro lingote de ouro.",
+      "addedAt": "2026-12-05T01:29:33.979Z",
+      "updatedAt": "2026-12-05T01:29:33.980Z"
+    },
+    {
       "id": "d57b22b1-82a6-4d82-9f03-4f5202221edb",
       "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/bd/8c/d5bd8cd9-e84c-73b0-1a4a-1ea397a71774/13UMGIM90177.rgb.jpg/600x600bb.jpg",
       "artist": "Legião Urbana",
