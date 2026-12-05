@@ -1,6 +1,23 @@
 {
   "albums": [
     {
+      "id": "d57b22b1-82a6-4d82-9f03-4f5202221edb",
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/bd/8c/d5bd8cd9-e84c-73b0-1a4a-1ea397a71774/13UMGIM90177.rgb.jpg/600x600bb.jpg",
+      "artist": "Legião Urbana",
+      "album": "Que País É Este",
+      "year": "1987",
+      "genre": "MPB",
+      "rating": 4,
+      "favoriteTracks": [
+        "Tédio (Com Um T Bem Grande P'ra Você)",
+        "Eu Sei",
+        "Mais Do Mesmo"
+      ],
+      "review": "Eu queria muito que eu pudesse falar que esse album me deu Tédio, mas só senti isso com Angra Dos Reis, todas as outras tem seu charme.",
+      "addedAt": "2026-12-05T01:15:08.374Z",
+      "updatedAt": "2026-12-05T01:15:08.374Z"
+    },
+    {
       "id": "e99199ee-dffc-408b-82d8-e62c055536c9",
       "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/da/72/ed/da72edf4-27c8-2d20-a870-3259f853a866/13UABIM70454.rgb.jpg/600x600bb.jpg",
       "artist": "Legião Urbana",
