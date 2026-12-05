@@ -1,3 +1,19 @@
 {
-  "albums": []
+  "albums": [
+    {
+      "id": "e6c2b497-41e0-4a19-b8c0-ccb200b6dc83",
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/73/09/e57309a2-eaf7-daa4-9e7d-94ea5977a2f2/13UMGIM90171.rgb.jpg/600x600bb.jpg",
+      "artist": "Legião Urbana",
+      "album": "Legião Urbana",
+      "year": "1985",
+      "genre": "Rock",
+      "rating": 4,
+      "favoriteTracks": [
+        "Ainda É Cedo"
+      ],
+      "review": "Aqui nasce a melhor ou, pelo menos, minha mais querida banda brasileira. Já começa com a loucura do Renato Russo e uma porrada de música boa, mesmo que Baader-Meinhof Blues seja só Teorema disfarçado.",
+      "addedAt": "2026-12-05T00:30:03.597Z",
+      "updatedAt": "2026-12-05T00:30:03.598Z"
+    }
+  ]
 }
