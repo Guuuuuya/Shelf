@@ -1,6 +1,22 @@
 {
   "albums": [
     {
+      "id": "e99199ee-dffc-408b-82d8-e62c055536c9",
+      "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/da/72/ed/da72edf4-27c8-2d20-a870-3259f853a866/13UABIM70454.rgb.jpg/600x600bb.jpg",
+      "artist": "Legião Urbana",
+      "album": "Dois",
+      "year": "1986",
+      "genre": "Brazilian",
+      "rating": 4,
+      "favoriteTracks": [
+        "Daniel Na Cova Dos Leões",
+        "Andrea Doria"
+      ],
+      "review": "Dois, duas vezes mais musica sem graca quanto o self titled, justamente pela loucura do nosso cantor falsamente russo. Impressionate o que conseguiu fazer nas minhas duas favoritas, as letras são simplesmente sensacionais.",
+      "addedAt": "2026-12-05T00:57:29.964Z",
+      "updatedAt": "2026-12-05T00:57:29.964Z"
+    },
+    {
       "id": "e6c2b497-41e0-4a19-b8c0-ccb200b6dc83",
       "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/73/09/e57309a2-eaf7-daa4-9e7d-94ea5977a2f2/13UMGIM90171.rgb.jpg/600x600bb.jpg",
       "artist": "Legião Urbana",
